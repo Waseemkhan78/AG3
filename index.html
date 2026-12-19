@@ -1,0 +1,1815 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Ahmadpur Graphic 3 — Traditional Eid &amp; Wedding Photography Studio</title>
+<meta name="description" content="Ahmadpur Graphic 3 is a contemporary Pakistani photography and cinematic videography studio in Ahmadpur East, Punjab, Pakistan. Traditional Eid portraits, weddings, and family sessions." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --emerald-deep: #0F2119;
+    --emerald: #163025;
+    --emerald-soft: #1F4032;
+    --emerald-line: rgba(214, 184, 122, 0.28);
+    --ivory: #FAF6EE;
+    --cream: #F3ECE0;
+    --sand: #E8DEC9;
+    --ink: #1B221E;
+    --ink-soft: #3F4741;
+    --muted: #66635B;
+    --gold: #A9833D;
+    --gold-bright: #D6B87A;
+    --gold-pale: #F5EBD4;
+    --border: #E0D5C1;
+    --border-strong: #C8B79A;
+    --danger: #8E3A36;
+    --danger-bg: #F7ECEB;
+    --serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+    --sans: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    --container: 1240px;
+    --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; overflow-x: hidden; }
+  body {
+    margin: 0;
+    background: var(--ivory);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 15px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+  img { display: block; max-width: 100%; height: auto; }
+  button, input, select, textarea { font-family: inherit; font-size: inherit; color: inherit; }
+  a { color: inherit; text-decoration: none; }
+
+  .container {
+    width: 100%;
+    max-width: var(--container);
+    margin: 0 auto;
+    padding: 0 22px;
+  }
+  @media (min-width: 768px) { .container { padding: 0 40px; } }
+
+  /* Subtle traditional lattice background accent */
+  .eid-pattern {
+    background-image:
+      radial-gradient(rgba(214,184,122,0.12) 1px, transparent 1px),
+      radial-gradient(rgba(214,184,122,0.06) 1px, transparent 1px);
+    background-size: 36px 36px;
+    background-position: 0 0, 18px 18px;
+  }
+
+  /* Typography */
+  .font-serif { font-family: var(--serif); }
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .eyebrow::before {
+    content: '';
+    width: 24px;
+    height: 1px;
+    background: currentColor;
+  }
+  .eyebrow.no-line::before { display: none; }
+  .section-title {
+    font-family: var(--serif);
+    font-weight: 600;
+    font-size: clamp(2rem, 4vw, 3.1rem);
+    line-height: 1.1;
+    letter-spacing: -0.01em;
+    margin: 10px 0 0;
+    color: var(--emerald-deep);
+  }
+  .section-dark .section-title { color: var(--ivory); }
+  .lead {
+    font-size: 15.5px;
+    color: var(--ink-soft);
+    line-height: 1.7;
+    max-width: 60ch;
+  }
+  .muted { color: var(--muted); }
+
+  /* Traditional Eid Ornament Divider */
+  .eid-divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    margin: 22px auto 0;
+    max-width: 280px;
+    color: var(--gold);
+  }
+  .eid-divider::before, .eid-divider::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, currentColor);
+  }
+  .eid-divider::after {
+    background: linear-gradient(90deg, currentColor, transparent);
+  }
+  .eid-divider.light { color: var(--gold-bright); }
+
+  /* Buttons */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 13px 26px;
+    font-size: 11.5px;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    border: 1px solid transparent;
+    border-radius: 2px;
+    cursor: pointer;
+    transition: background 0.3s var(--ease), color 0.3s var(--ease), border-color 0.3s var(--ease), transform 0.2s var(--ease);
+    white-space: nowrap;
+  }
+  .btn:active { transform: translateY(1px); }
+  .btn-primary {
+    background: var(--emerald);
+    color: var(--ivory);
+    border-color: var(--emerald);
+  }
+  .btn-primary:hover { background: var(--gold); border-color: var(--gold); color: #fff; }
+  .btn-gold {
+    background: var(--gold-bright);
+    color: var(--emerald-deep);
+    border-color: var(--gold-bright);
+  }
+  .btn-gold:hover { background: #E4CA93; border-color: #E4CA93; }
+  .btn-outline {
+    background: transparent;
+    color: var(--emerald-deep);
+    border-color: var(--border-strong);
+  }
+  .btn-outline:hover { border-color: var(--emerald); background: rgba(22,48,37,0.05); }
+  .btn-outline-light {
+    background: transparent;
+    color: var(--ivory);
+    border-color: rgba(214,184,122,0.55);
+  }
+  .btn-outline-light:hover { border-color: var(--gold-bright); background: rgba(214,184,122,0.12); }
+  .btn-sm { padding: 9px 18px; font-size: 11px; }
+
+  /* Original Uploaded Logo Styling (exact aspect ratio preserved) */
+  .brand-logo-btn {
+    background: none;
+    border: 0;
+    padding: 0;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    flex-shrink: 0;
+  }
+  .brand-logo-img {
+    height: 46px;
+    width: auto;
+    object-fit: contain;
+    display: block;
+  }
+  @media (min-width: 768px) {
+    .brand-logo-img { height: 52px; }
+  }
+  .hero-logo-img {
+    width: min(360px, 84vw);
+    height: auto;
+    object-fit: contain;
+    margin: 0 auto 20px;
+    filter: drop-shadow(0 6px 20px rgba(0,0,0,0.28));
+  }
+  @media (min-width: 960px) {
+    .hero-logo-img { margin: 0 0 22px 0; width: 390px; }
+  }
+  .footer-logo-img {
+    height: 62px;
+    width: auto;
+    object-fit: contain;
+    margin-bottom: 14px;
+  }
+
+  /* Header (Deep Emerald Traditional Eid Bar) */
+  .site-header {
+    position: sticky;
+    top: 0;
+    z-index: 60;
+    background: rgba(15, 33, 25, 0.96);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--emerald-line);
+  }
+  .header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 78px;
+    gap: 20px;
+  }
+  .desktop-nav {
+    display: none;
+    align-items: center;
+    gap: 30px;
+  }
+  @media (min-width: 960px) { .desktop-nav { display: flex; } }
+  .nav-link {
+    font-size: 11.5px;
+    font-weight: 500;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: rgba(250,246,238,0.8);
+    position: relative;
+    padding: 6px 0;
+    background: none;
+    border: 0;
+    cursor: pointer;
+    transition: color 0.25s;
+  }
+  .nav-link::after {
+    content: '';
+    position: absolute;
+    left: 0; right: 0; bottom: 0;
+    height: 1px;
+    background: var(--gold-bright);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.3s var(--ease);
+  }
+  .nav-link:hover, .nav-link.active { color: var(--gold-bright); }
+  .nav-link.active::after, .nav-link:hover::after { transform: scaleX(1); }
+  .header-actions { display: flex; align-items: center; gap: 12px; }
+  .header-cta { display: none; }
+  @media (min-width: 640px) { .header-cta { display: inline-flex; } }
+  .menu-toggle {
+    display: inline-flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    width: 42px;
+    height: 42px;
+    background: none;
+    border: 1px solid rgba(214,184,122,0.45);
+    cursor: pointer;
+    padding: 10px;
+  }
+  @media (min-width: 960px) { .menu-toggle { display: none; } }
+  .menu-toggle span {
+    display: block;
+    width: 100%;
+    height: 1.5px;
+    background: var(--gold-bright);
+    transition: transform 0.3s var(--ease), opacity 0.2s;
+  }
+  .menu-toggle.open span:nth-child(1) { transform: translateY(6.5px) rotate(45deg); }
+  .menu-toggle.open span:nth-child(2) { opacity: 0; }
+  .menu-toggle.open span:nth-child(3) { transform: translateY(-6.5px) rotate(-45deg); }
+
+  /* Mobile Drawer */
+  .mobile-menu {
+    position: fixed;
+    inset: 78px 0 0 0;
+    background: var(--emerald-deep);
+    color: var(--ivory);
+    z-index: 55;
+    padding: 32px 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    transform: translateY(-10px);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s var(--ease), transform 0.3s var(--ease);
+    overflow-y: auto;
+    border-top: 1px solid var(--emerald-line);
+  }
+  .mobile-menu.open { opacity: 1; transform: translateY(0); pointer-events: auto; }
+  .mobile-nav-link {
+    font-family: var(--serif);
+    font-size: 30px;
+    color: var(--ivory);
+    padding: 14px 0;
+    border-bottom: 1px solid var(--emerald-line);
+    background: none;
+    border-left: 0; border-right: 0; border-top: 0;
+    text-align: left;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .mobile-nav-link.active { color: var(--gold-bright); }
+
+  /* Views */
+  .page-view { display: none; animation: fadeIn 0.4s var(--ease); }
+  .page-view.active { display: block; }
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(6px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .reveal {
+    opacity: 0;
+    transform: translateY(16px);
+    transition: opacity 0.65s var(--ease), transform 0.65s var(--ease);
+  }
+  .reveal.visible { opacity: 1; transform: translateY(0); }
+  @media (prefers-reduced-motion: reduce) {
+    .reveal { opacity: 1; transform: none; transition: none; }
+    .page-view { animation: none; }
+  }
+
+  /* Traditional Eid Hero Section */
+  .hero {
+    background: radial-gradient(ellipse at 25% 20%, #1F4032 0%, #132920 55%, #0D1D16 100%);
+    color: var(--ivory);
+    position: relative;
+    overflow: hidden;
+    border-bottom: 2px solid var(--gold);
+  }
+  .hero-inner {
+    padding: 58px 0 68px;
+    position: relative;
+    z-index: 2;
+  }
+  @media (min-width: 960px) { .hero-inner { padding: 72px 0 82px; } }
+  .hero-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 44px;
+    align-items: center;
+  }
+  @media (min-width: 960px) {
+    .hero-grid { grid-template-columns: 1.12fr 0.88fr; gap: 56px; }
+  }
+  .hero-copy { text-align: center; }
+  @media (min-width: 960px) { .hero-copy { text-align: left; } }
+  .eid-greeting {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 6px 14px;
+    border: 1px solid rgba(214,184,122,0.42);
+    background: rgba(214,184,122,0.08);
+    color: var(--gold-bright);
+    font-size: 10.5px;
+    font-weight: 600;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    margin-bottom: 22px;
+  }
+  .hero h1 {
+    font-family: var(--serif);
+    font-weight: 500;
+    font-size: clamp(2.2rem, 4.4vw, 3.6rem);
+    line-height: 1.08;
+    margin: 0 0 14px;
+    color: var(--ivory);
+  }
+  .hero h1 em { color: var(--gold-bright); font-style: italic; }
+  .hero-sub {
+    color: rgba(250,246,238,0.82);
+    font-size: 15px;
+    max-width: 52ch;
+    margin: 0 auto 28px;
+  }
+  @media (min-width: 960px) { .hero-sub { margin: 0 0 28px 0; } }
+  .hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+    margin-bottom: 28px;
+  }
+  @media (min-width: 960px) { .hero-actions { justify-content: flex-start; } }
+  .hero-meta-bar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px 24px;
+    padding-top: 20px;
+    border-top: 1px solid var(--emerald-line);
+    font-size: 11.5px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: rgba(250,246,238,0.74);
+  }
+  @media (min-width: 960px) { .hero-meta-bar { justify-content: flex-start; } }
+  .hero-meta-bar strong { color: var(--gold-bright); font-weight: 500; }
+
+  /* Mughal Arch Hero Frame */
+  .arch-stage {
+    position: relative;
+    max-width: 440px;
+    margin: 0 auto;
+    width: 100%;
+  }
+  .arch-outer {
+    border: 1px solid rgba(214,184,122,0.58);
+    padding: 12px;
+    border-radius: 220px 220px 4px 4px;
+    background: rgba(15,33,25,0.45);
+    position: relative;
+  }
+  .arch-inner {
+    border-radius: 210px 210px 2px 2px;
+    overflow: hidden;
+    aspect-ratio: 3 / 3.9;
+    position: relative;
+    background: var(--emerald-soft);
+  }
+  .arch-inner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 20%;
+    transition: transform 0.9s var(--ease);
+  }
+  .arch-outer:hover .arch-inner img { transform: scale(1.04); }
+  .arch-caption {
+    position: absolute;
+    inset: auto 0 0 0;
+    padding: 20px 18px 16px;
+    background: linear-gradient(180deg, transparent, rgba(15,33,25,0.88));
+    text-align: center;
+    color: var(--ivory);
+  }
+  .arch-caption small {
+    display: block;
+    font-size: 10px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--gold-bright);
+  }
+  .arch-caption strong { font-family: var(--serif); font-size: 20px; font-weight: 500; }
+
+  /* Profile Quick Strip */
+  .profile-strip {
+    background: var(--cream);
+    border-bottom: 1px solid var(--border);
+  }
+  .strip-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+  @media (min-width: 768px) { .strip-grid { grid-template-columns: repeat(4, 1fr); } }
+  .strip-item {
+    padding: 20px 18px;
+    border-right: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+    text-align: center;
+  }
+  .strip-item:last-child { border-right: 0; }
+  @media (min-width: 768px) { .strip-item { border-bottom: 0; text-align: left; padding: 22px 24px; } }
+  .strip-item span {
+    display: block;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 4px;
+  }
+  .strip-item strong {
+    font-family: var(--serif);
+    font-size: 19px;
+    font-weight: 600;
+    color: var(--emerald-deep);
+  }
+
+  /* Sections */
+  .section { padding: 72px 0; }
+  @media (min-width: 960px) { .section { padding: 96px 0; } }
+  .section-cream {
+    background: var(--cream);
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+  }
+  .section-dark {
+    background: radial-gradient(ellipse at 80% 10%, #1E3E30 0%, #11241C 70%);
+    color: var(--ivory);
+  }
+  .section-dark .lead { color: rgba(250,246,238,0.78); }
+  .section-dark .eyebrow { color: var(--gold-bright); }
+  .section-head {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-bottom: 42px;
+  }
+  @media (min-width: 768px) {
+    .section-head.split {
+      flex-direction: row;
+      align-items: flex-end;
+      justify-content: space-between;
+    }
+  }
+
+  .sample-notice {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 11px;
+    letter-spacing: 0.04em;
+    color: var(--emerald);
+    background: #EAF0EC;
+    border: 1px solid rgba(22,48,37,0.2);
+    padding: 7px 14px;
+    margin-top: 14px;
+  }
+
+  /* Asymmetrical Editorial Gallery */
+  .editorial-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  @media (min-width: 768px) {
+    .editorial-grid { grid-template-columns: repeat(12, 1fr); gap: 20px; }
+  }
+  .gallery-tile {
+    position: relative;
+    overflow: hidden;
+    background: var(--sand);
+    cursor: pointer;
+    border: 1px solid var(--border);
+    padding: 0;
+    text-align: left;
+  }
+  .gallery-tile img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.75s var(--ease);
+  }
+  .gallery-tile:hover img { transform: scale(1.04); }
+  .gallery-caption {
+    position: absolute;
+    inset: auto 0 0 0;
+    padding: 18px 20px;
+    background: linear-gradient(180deg, transparent, rgba(15,33,25,0.88));
+    color: var(--ivory);
+    opacity: 0;
+    transform: translateY(6px);
+    transition: opacity 0.35s var(--ease), transform 0.35s var(--ease);
+  }
+  .gallery-tile:hover .gallery-caption, .gallery-tile:focus-visible .gallery-caption { opacity: 1; transform: translateY(0); }
+  .gallery-caption small {
+    display: block;
+    font-size: 10px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--gold-bright);
+  }
+  .gallery-caption strong { font-family: var(--serif); font-size: 20px; font-weight: 500; }
+  @media (min-width: 768px) {
+    .tile-dominant { grid-column: span 7; aspect-ratio: 4/3; }
+    .tile-tall { grid-column: span 5; aspect-ratio: 4/4.2; border-radius: 160px 160px 2px 2px; }
+    .tile-third { grid-column: span 4; aspect-ratio: 4/3; }
+  }
+  @media (max-width: 767px) {
+    .gallery-tile { aspect-ratio: 4/3; }
+    .gallery-caption { opacity: 1; transform: none; }
+  }
+
+  /* Overview */
+  .overview-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 40px;
+    align-items: start;
+  }
+  @media (min-width: 960px) { .overview-grid { grid-template-columns: 1.08fr 0.92fr; gap: 60px; } }
+  .detail-list { border-top: 1px solid var(--border); }
+  .detail-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 15px 0;
+    border-bottom: 1px solid var(--border);
+    font-size: 14px;
+  }
+  .detail-row span { color: var(--muted); }
+  .detail-row strong { text-align: right; font-weight: 500; color: var(--emerald-deep); }
+
+  /* Services */
+  .services-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+  @media (min-width: 768px) { .services-grid { grid-template-columns: repeat(3, 1fr); } }
+  .service-card {
+    background: rgba(15,33,25,0.55);
+    border: 1px solid var(--emerald-line);
+    padding: 32px 28px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: border-color 0.3s var(--ease);
+    position: relative;
+  }
+  .service-card::before {
+    content: '';
+    position: absolute;
+    inset: 6px;
+    border: 1px solid rgba(214,184,122,0.12);
+    pointer-events: none;
+  }
+  .service-card:hover { border-color: var(--gold-bright); }
+  .service-num {
+    font-family: var(--serif);
+    font-size: 15px;
+    color: var(--gold-bright);
+    letter-spacing: 0.14em;
+    margin-bottom: 16px;
+    display: block;
+  }
+  .service-card h3 {
+    font-family: var(--serif);
+    font-size: 28px;
+    font-weight: 500;
+    margin: 0 0 10px;
+    color: var(--ivory);
+  }
+  .service-card p { font-size: 14px; color: rgba(250,246,238,0.74); margin: 0 0 24px; }
+
+  /* Packages */
+  .packages-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  @media (min-width: 640px) { .packages-grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (min-width: 1100px) { .packages-grid { grid-template-columns: repeat(4, 1fr); } }
+  .package-card {
+    background: #fff;
+    border: 1px solid var(--border);
+    padding: 28px 24px;
+    display: flex;
+    flex-direction: column;
+    transition: border-color 0.3s var(--ease), transform 0.3s var(--ease);
+    position: relative;
+  }
+  .package-card:hover { border-color: var(--gold); transform: translateY(-2px); }
+  .package-card.featured {
+    border: 1px solid var(--gold);
+    background: var(--gold-pale);
+  }
+  .pkg-tag {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 8px;
+  }
+  .package-card h3 {
+    font-family: var(--serif);
+    font-size: 30px;
+    font-weight: 600;
+    margin: 0 0 8px;
+    color: var(--emerald-deep);
+  }
+  .pkg-price {
+    font-family: var(--serif);
+    font-size: 22px;
+    font-weight: 600;
+    color: var(--emerald);
+    padding: 14px 0;
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+    margin: 14px 0 18px;
+  }
+  .pkg-price small {
+    display: block;
+    font-family: var(--sans);
+    font-size: 11px;
+    font-weight: 400;
+    color: var(--muted);
+    margin-top: 2px;
+  }
+  .pkg-list { list-style: none; margin: 0 0 24px; padding: 0; font-size: 13.5px; color: var(--ink-soft); flex: 1; }
+  .pkg-list li { padding: 6px 0 6px 18px; position: relative; }
+  .pkg-list li::before { content: '✦'; position: absolute; left: 0; color: var(--gold); font-size: 10px; top: 8px; }
+  .pkg-meta { font-size: 12px; color: var(--muted); margin-bottom: 16px; }
+
+  /* Steps */
+  .steps-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 28px;
+    border-top: 1px solid var(--border);
+    padding-top: 36px;
+  }
+  @media (min-width: 768px) { .steps-grid { grid-template-columns: repeat(4, 1fr); } }
+  .step-item span {
+    font-family: var(--serif);
+    font-size: 34px;
+    color: var(--gold);
+    display: block;
+    line-height: 1;
+    margin-bottom: 10px;
+  }
+  .step-item h4 { font-family: var(--serif); font-size: 22px; font-weight: 600; margin: 0 0 8px; color: var(--emerald-deep); }
+  .step-item p { font-size: 13.5px; color: var(--ink-soft); margin: 0; }
+
+  /* FAQ */
+  .faq-list { border-top: 1px solid var(--border); max-width: 820px; }
+  .faq-item { border-bottom: 1px solid var(--border); }
+  .faq-btn {
+    width: 100%; display: flex; justify-content: space-between; align-items: center; gap: 20px;
+    padding: 20px 0; background: none; border: 0; text-align: left; cursor: pointer;
+    font-family: var(--serif); font-size: 22px; font-weight: 600; color: var(--emerald-deep);
+  }
+  .faq-icon { font-family: var(--sans); font-size: 20px; color: var(--gold); transition: transform 0.3s var(--ease); flex-shrink: 0; }
+  .faq-item.open .faq-icon { transform: rotate(45deg); }
+  .faq-panel { max-height: 0; overflow: hidden; transition: max-height 0.35s var(--ease); }
+  .faq-panel p { margin: 0 0 22px; color: var(--ink-soft); font-size: 14.5px; max-width: 66ch; }
+
+  /* Page Hero (Internal) */
+  .page-hero {
+    background: radial-gradient(ellipse at 15% 20%, #1C3A2D 0%, #10231B 100%);
+    color: var(--ivory);
+    border-bottom: 2px solid var(--gold);
+    padding: 60px 0 48px;
+  }
+  .page-hero .eyebrow { color: var(--gold-bright); }
+  .page-hero .lead { color: rgba(250,246,238,0.8); }
+  .page-hero h1 {
+    font-family: var(--serif);
+    font-weight: 500;
+    font-size: clamp(2.2rem, 4.5vw, 3.6rem);
+    line-height: 1.08;
+    margin: 10px 0 12px;
+  }
+
+  /* Portfolio */
+  .filter-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 34px; }
+  .filter-btn {
+    padding: 9px 18px; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase;
+    background: transparent; border: 1px solid var(--border-strong); color: var(--ink-soft); cursor: pointer;
+    transition: all 0.25s var(--ease);
+  }
+  .filter-btn:hover { border-color: var(--emerald); color: var(--emerald-deep); }
+  .filter-btn.active { background: var(--emerald); border-color: var(--emerald); color: var(--gold-bright); }
+  .portfolio-grid { display: grid; grid-template-columns: 1fr; gap: 20px; }
+  @media (min-width: 640px) { .portfolio-grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (min-width: 1024px) { .portfolio-grid { grid-template-columns: repeat(3, 1fr); } }
+  .portfolio-card {
+    background: #fff; border: 1px solid var(--border); overflow: hidden; cursor: pointer;
+    text-align: left; padding: 0; transition: border-color 0.3s var(--ease);
+  }
+  .portfolio-card:hover { border-color: var(--gold); }
+  .portfolio-card .img-wrap { aspect-ratio: 4/3; overflow: hidden; background: var(--sand); }
+  .portfolio-card img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.7s var(--ease); }
+  .portfolio-card:hover img { transform: scale(1.05); }
+  .portfolio-card-info { padding: 16px 18px; }
+  .portfolio-card-info small { font-size: 10px; letter-spacing: 0.15em; text-transform: uppercase; color: var(--gold); display: block; margin-bottom: 4px; }
+  .portfolio-card-info strong { font-family: var(--serif); font-size: 21px; font-weight: 600; color: var(--emerald-deep); display: block; }
+  .portfolio-card-info span { font-size: 12px; color: var(--muted); }
+
+  /* Booking */
+  .booking-layout { display: grid; grid-template-columns: 1fr; gap: 36px; align-items: start; }
+  @media (min-width: 980px) { .booking-layout { grid-template-columns: 1.35fr 0.65fr; } }
+  .form-card { background: #fff; border: 1px solid var(--border); padding: 32px; }
+  @media (max-width: 639px) { .form-card { padding: 22px 18px; } }
+  .form-grid { display: grid; grid-template-columns: 1fr; gap: 18px; }
+  @media (min-width: 640px) { .form-grid.cols-2 { grid-template-columns: repeat(2, 1fr); } }
+  .field { display: flex; flex-direction: column; gap: 6px; }
+  .field label { font-size: 11px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--emerald); }
+  .field input, .field select, .field textarea {
+    padding: 12px 14px; background: var(--ivory); border: 1px solid var(--border-strong); border-radius: 2px; width: 100%;
+  }
+  .field input:focus, .field select:focus, .field textarea:focus { outline: none; border-color: var(--gold); background: #fff; }
+  .field .error-msg { font-size: 12px; color: var(--danger); display: none; }
+  .field.has-error input, .field.has-error select, .field.has-error textarea { border-color: var(--danger); background: var(--danger-bg); }
+  .field.has-error .error-msg { display: block; }
+  .slot-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  @media (min-width: 540px) { .slot-grid { grid-template-columns: repeat(3, 1fr); } }
+  .slot-btn {
+    padding: 11px 10px; font-size: 12px; border: 1px solid var(--border-strong);
+    background: var(--ivory); cursor: pointer; text-align: center; transition: all 0.2s;
+  }
+  .slot-btn:hover { border-color: var(--emerald); }
+  .slot-btn.active { background: var(--emerald); border-color: var(--emerald); color: var(--gold-bright); }
+  .slot-btn.booked { background: var(--danger-bg); border-color: #D7B4B2; color: var(--danger); }
+  .slot-btn.booked.active { background: var(--danger); border-color: var(--danger); color: #fff; }
+  .sidebar-box { background: var(--cream); border: 1px solid var(--border); padding: 26px; margin-bottom: 20px; }
+  .sidebar-box h3 { font-family: var(--serif); font-size: 24px; font-weight: 600; margin: 0 0 12px; color: var(--emerald-deep); }
+  .notice-box { background: #EAF0EC; border-left: 3px solid var(--emerald); padding: 14px 16px; font-size: 13px; color: var(--emerald-deep); margin: 18px 0; }
+  .warn-box { background: #FBF4E7; border-left: 3px solid var(--gold); padding: 14px 16px; font-size: 13px; color: #5C4924; margin: 18px 0; }
+  .booking-result { margin-top: 24px; border: 1px solid var(--emerald); background: #fff; padding: 24px; display: none; }
+  .booking-result.visible { display: block; }
+  .wa-preview {
+    background: var(--ivory); border: 1px solid var(--border); padding: 14px 16px;
+    font-size: 13px; white-space: pre-wrap; margin: 14px 0;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace; line-height: 1.5;
+  }
+
+  /* Admin */
+  .admin-tabs { display: flex; flex-wrap: wrap; gap: 6px; border-bottom: 1px solid var(--border); margin-bottom: 24px; }
+  .admin-tab {
+    padding: 12px 18px; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase;
+    background: none; border: 0; border-bottom: 2px solid transparent; color: var(--muted); cursor: pointer;
+  }
+  .admin-tab.active { color: var(--emerald-deep); border-bottom-color: var(--gold); font-weight: 600; }
+  .kpi-row { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin-bottom: 24px; }
+  @media (min-width: 768px) { .kpi-row { grid-template-columns: repeat(4, 1fr); } }
+  .kpi-card { background: #fff; border: 1px solid var(--border); padding: 18px 20px; }
+  .kpi-card small { font-size: 10px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); }
+  .kpi-card strong { display: block; font-family: var(--serif); font-size: 32px; font-weight: 600; margin-top: 4px; color: var(--emerald-deep); }
+  .table-wrap { overflow-x: auto; background: #fff; border: 1px solid var(--border); }
+  table { width: 100%; border-collapse: collapse; min-width: 680px; }
+  th, td { padding: 12px 14px; border-bottom: 1px solid var(--border); text-align: left; font-size: 13px; vertical-align: top; }
+  th { font-size: 10px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--emerald); background: var(--cream); }
+  .status-pill { display: inline-block; padding: 3px 9px; font-size: 10px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; border: 1px solid currentColor; }
+  .status-Pending { color: #8C6D2E; background: #FBF4E7; }
+  .status-Approved { color: var(--emerald); background: #EAF0EC; }
+  .status-Rejected { color: var(--danger); background: var(--danger-bg); }
+  .status-Cancelled { color: var(--muted); background: var(--sand); }
+
+  /* Lightbox */
+  .lightbox { position: fixed; inset: 0; background: rgba(11,22,17,0.95); z-index: 100; display: none; flex-direction: column; justify-content: center; align-items: center; padding: 24px; }
+  .lightbox.open { display: flex; }
+  .lightbox-img-wrap { max-width: 92vw; max-height: 76vh; }
+  .lightbox-img-wrap img { max-width: 100%; max-height: 76vh; object-fit: contain; border: 1px solid rgba(214,184,122,0.3); }
+  .lightbox-caption { color: var(--ivory); text-align: center; margin-top: 16px; }
+  .lightbox-caption small { color: var(--gold-bright); font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; }
+  .lightbox-caption strong { display: block; font-family: var(--serif); font-size: 24px; font-weight: 500; }
+  .lb-btn {
+    position: fixed; background: rgba(250,246,238,0.08); border: 1px solid rgba(214,184,122,0.4);
+    color: var(--ivory); width: 44px; height: 44px; display: grid; place-items: center; cursor: pointer; font-size: 20px;
+  }
+  .lb-btn:hover { background: var(--gold); border-color: var(--gold); color: #fff; }
+  .lb-close { top: 20px; right: 20px; }
+  .lb-prev { left: 16px; top: 50%; transform: translateY(-50%); }
+  .lb-next { right: 16px; top: 50%; transform: translateY(-50%); }
+
+  /* Toast */
+  .toast {
+    position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%) translateY(16px);
+    background: var(--emerald-deep); color: var(--ivory); border: 1px solid var(--gold-bright);
+    padding: 12px 22px; font-size: 13px; z-index: 120; opacity: 0; pointer-events: none;
+    transition: opacity 0.3s var(--ease), transform 0.3s var(--ease); max-width: 90vw; text-align: center;
+  }
+  .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+  /* Footer */
+  .site-footer {
+    background: var(--emerald-deep);
+    color: var(--ivory);
+    padding: 64px 0 32px;
+    border-top: 2px solid var(--gold);
+  }
+  .footer-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 36px;
+    padding-bottom: 44px;
+    border-bottom: 1px solid var(--emerald-line);
+  }
+  @media (min-width: 768px) { .footer-grid { grid-template-columns: 1.4fr 1fr 1fr; } }
+  .footer-col h4 { font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--gold-bright); margin: 0 0 16px; }
+  .footer-col ul { list-style: none; padding: 0; margin: 0; }
+  .footer-col li { margin-bottom: 10px; }
+  .footer-col button, .footer-col a {
+    background: none; border: 0; padding: 0; color: rgba(250,246,238,0.78); font-size: 14px; cursor: pointer;
+  }
+  .footer-col button:hover, .footer-col a:hover { color: var(--gold-bright); }
+  .footer-bottom {
+    display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px;
+    padding-top: 24px; font-size: 12px; color: rgba(250,246,238,0.58);
+  }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <button type="button" class="brand-logo-btn" onclick="navigate('home')" aria-label="Ahmadpur Graphic 3 Home">
+      <img src="assets/logo-light.png" alt="Ahmadpur Graphic 3 Photography Studio" class="brand-logo-img" />
+    </button>
+
+    <nav class="desktop-nav" aria-label="Primary navigation">
+      <button type="button" class="nav-link active" data-route="home" onclick="navigate('home')">Overview</button>
+      <button type="button" class="nav-link" data-route="portfolio" onclick="navigate('portfolio')">Portfolio</button>
+      <button type="button" class="nav-link" data-route="packages" onclick="navigate('packages')">Packages</button>
+      <button type="button" class="nav-link" data-route="about" onclick="navigate('about')">About</button>
+    </nav>
+
+    <div class="header-actions">
+      <button type="button" class="btn btn-gold btn-sm header-cta" onclick="navigate('booking')">Check Availability</button>
+      <button type="button" class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false" onclick="toggleMobileMenu()">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <button type="button" class="mobile-nav-link active" data-route="home" onclick="navigate('home')">Overview <span>→</span></button>
+  <button type="button" class="mobile-nav-link" data-route="portfolio" onclick="navigate('portfolio')">Portfolio <span>→</span></button>
+  <button type="button" class="mobile-nav-link" data-route="packages" onclick="navigate('packages')">Packages <span>→</span></button>
+  <button type="button" class="mobile-nav-link" data-route="about" onclick="navigate('about')">About <span>→</span></button>
+  <button type="button" class="mobile-nav-link" data-route="booking" onclick="navigate('booking')">Check Availability <span>→</span></button>
+  <div style="margin-top:24px;">
+    <a class="btn btn-gold" style="width:100%;" href="https://wa.me/923029155776?text=Assalam-o-Alaikum%2C%20I%20would%20like%20to%20enquire%20about%20booking%20with%20Ahmadpur%20Graphic%203." target="_blank" rel="noopener">WhatsApp +92 302 9155776</a>
+    <p style="font-size:12px; color:rgba(250,246,238,0.6); margin-top:12px; text-align:center;">Ahmadpur East, Punjab, Pakistan</p>
+  </div>
+</div>
+
+<main>
+  <!-- ==================== PAGE 1: HOME / STUDIO PROFILE ==================== -->
+  <section id="view-home" class="page-view active">
+    <div class="hero eid-pattern">
+      <div class="container hero-inner">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <div class="eid-greeting">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a9.9 9.9 0 0 0-3.1.5 8 8 0 0 1 0 19A10 10 0 1 0 12 2z"/><polygon points="18,6 18.8,8.2 21,8.2 19.2,9.5 19.9,11.7 18,10.4 16.1,11.7 16.8,9.5 15,8.2 17.2,8.2"/></svg>
+              Traditional Eid &amp; Celebrations · Ahmadpur East
+            </div>
+            <img src="assets/logo-light.png" alt="Ahmadpur Graphic 3 Official Logo" class="hero-logo-img" />
+            <h1>Capturing <em>Timeless Eid</em> &amp; Wedding Memories</h1>
+            <p class="hero-sub">Warm heritage portraits, festive Eid gatherings, weddings, and cinematic films crafted with quiet elegance in Ahmadpur East, Punjab, Pakistan.</p>
+            <div class="hero-actions">
+              <button type="button" class="btn btn-gold" onclick="navigate('booking')">Check Availability</button>
+              <a class="btn btn-outline-light" href="https://wa.me/923029155776?text=Assalam-o-Alaikum%2C%20I%20would%20like%20to%20book%20a%20session%20with%20Ahmadpur%20Graphic%203." target="_blank" rel="noopener">Enquire on WhatsApp</a>
+            </div>
+            <div class="hero-meta-bar">
+              <span><strong>Category:</strong> Photography &amp; Film Studio</span>
+              <span><strong>Location:</strong> Ahmadpur East, Punjab</span>
+              <span><strong>WhatsApp:</strong> +92 302 9155776</span>
+            </div>
+          </div>
+
+          <div class="arch-stage">
+            <div class="arch-outer">
+              <div class="arch-inner">
+                <img src="assets/watermarked_img_12348432838710671653.jpg" alt="Traditional Eid portrait in sage green and ivory — illustrative preview" />
+                <div class="arch-caption">
+                  <small>Eid Photography · Sample Preview</small>
+                  <strong>Morning Light Festive</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="profile-strip">
+      <div class="container">
+        <div class="strip-grid">
+          <div class="strip-item">
+            <span>Studio Identity</span>
+            <strong>Ahmadpur Graphic 3</strong>
+          </div>
+          <div class="strip-item">
+            <span>Primary Services</span>
+            <strong>Photo · Film · Combo</strong>
+          </div>
+          <div class="strip-item">
+            <span>Service Area</span>
+            <strong>Ahmadpur East &amp; Beyond</strong>
+          </div>
+          <div class="strip-item">
+            <span>Booking Policy</span>
+            <strong>Studio Approval Required</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Asymmetrical Editorial Gallery -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head split reveal">
+          <div>
+            <span class="eyebrow">Selected Showcase</span>
+            <h2 class="section-title">Festive &amp; Wedding Gallery</h2>
+            <p class="lead" style="margin-top:10px;">An art-directed preview blending Traditional Eid warmth, heritage courtyards, and family portraits.</p>
+            <div class="sample-notice">Illustrative sample imagery — replace with Ahmadpur Graphic 3’s original client photographs in config or Admin.</div>
+          </div>
+          <button type="button" class="btn btn-outline" onclick="navigate('portfolio')">View Full Portfolio →</button>
+        </div>
+
+        <div class="editorial-grid reveal">
+          <button type="button" class="gallery-tile tile-dominant" onclick="openLightbox(0)">
+            <img src="assets/watermarked_img_6349970127252568271.jpg" alt="Heritage courtyard wedding couple preview" loading="lazy" />
+            <div class="gallery-caption"><small>Wedding &amp; Events · Sample Preview</small><strong>Golden Hour Courtyard</strong></div>
+          </button>
+          <button type="button" class="gallery-tile tile-tall" onclick="openLightbox(1)">
+            <img src="assets/watermarked_img_4616527851213402314.jpg" alt="Editorial bridal portrait preview" loading="lazy" />
+            <div class="gallery-caption"><small>Photography · Sample Preview</small><strong>Bridal Window Light</strong></div>
+          </button>
+          <button type="button" class="gallery-tile tile-third" onclick="openLightbox(2)">
+            <img src="assets/watermarked_img_14484937413520485656.jpg" alt="Cinematic wedding videography camera setup preview" loading="lazy" />
+            <div class="gallery-caption"><small>Cinematic Videography · Sample</small><strong>Reception Film Coverage</strong></div>
+          </button>
+          <button type="button" class="gallery-tile tile-third" onclick="openLightbox(3)">
+            <img src="assets/watermarked_img_2197687957662152406.jpg" alt="Multi-generational Pakistani family portrait preview" loading="lazy" />
+            <div class="gallery-caption"><small>Family Portraits · Sample</small><strong>Veranda Generations</strong></div>
+          </button>
+          <button type="button" class="gallery-tile tile-third" onclick="openLightbox(5)">
+            <img src="assets/watermarked_img_12705379885435597409.jpg" alt="Heirloom wedding jewelry and calligraphy preview" loading="lazy" />
+            <div class="gallery-caption"><small>Photography · Sample</small><strong>Heirloom Details &amp; Florals</strong></div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Studio Overview with Dark Logo on Ivory Card -->
+    <section class="section section-cream">
+      <div class="container">
+        <div class="overview-grid reveal">
+          <div>
+            <span class="eyebrow">Studio Overview</span>
+            <h2 class="section-title">Heritage Warmth. Honest Craft.</h2>
+            <p class="lead" style="margin-top:16px;">Ahmadpur Graphic 3 celebrates family traditions with calm direction and refined composition. From intimate Eid morning portraits to full wedding celebrations in Ahmadpur East, our focus stays on genuine emotion, dignified framing, and warm natural light.</p>
+            <div style="margin-top:26px; display:flex; flex-wrap:wrap; gap:12px;">
+              <button type="button" class="btn btn-primary" onclick="navigate('about')">Read Our Story</button>
+              <button type="button" class="btn btn-outline" onclick="navigate('booking')">Check Date Availability</button>
+            </div>
+          </div>
+          <div style="background:#fff; border:1px solid var(--border); padding:28px;">
+            <img src="assets/logo-dark.png" alt="Ahmadpur Graphic 3 dark variant logo" style="height:56px; width:auto; margin:0 auto 20px;" />
+            <div class="detail-list" id="studioOverviewDetails"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section section-dark eid-pattern">
+      <div class="container">
+        <div class="section-head split reveal">
+          <div>
+            <span class="eyebrow">Craft &amp; Coverage</span>
+            <h2 class="section-title">Studio Services</h2>
+          </div>
+          <p class="lead" style="margin:0; font-size:14.5px;">Choose photography, cinematic videography, or a coordinated combo for Eid, family gatherings, and weddings.</p>
+        </div>
+        <div class="services-grid reveal">
+          <div class="service-card">
+            <div>
+              <span class="service-num">01</span>
+              <h3>Photography</h3>
+              <p>Composed Eid portraits, bridal and groom frames, candid family gatherings, and heritage courtyard sessions graded in warm natural tones.</p>
+            </div>
+            <button type="button" class="btn btn-outline-light btn-sm" onclick="selectServiceAndBook('Photography')">Enquire for Photography</button>
+          </div>
+          <div class="service-card">
+            <div>
+              <span class="service-num">02</span>
+              <h3>Cinematic Videography</h3>
+              <p>Atmospheric highlights and event films crafted with smooth camera movement, thoughtful pacing, and authentic celebration sound.</p>
+            </div>
+            <button type="button" class="btn btn-outline-light btn-sm" onclick="selectServiceAndBook('Cinematic Videography')">Enquire for Videography</button>
+          </div>
+          <div class="service-card">
+            <div>
+              <span class="service-num">03</span>
+              <h3>Photography + Videography Combo</h3>
+              <p>Unified still and motion storytelling planned together so every key ritual, Eid portrait, and candid smile is captured seamlessly.</p>
+            </div>
+            <button type="button" class="btn btn-gold btn-sm" onclick="selectServiceAndBook('Photo + Video Combo')">Enquire for Combo</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Packages Preview -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head split reveal">
+          <div>
+            <span class="eyebrow">Editable Package Structure</span>
+            <h2 class="section-title">Packages Preview</h2>
+            <p class="lead" style="margin-top:10px;">Four clear tiers ready for confirmed studio pricing and deliverables. Select any tier to prefill your booking enquiry.</p>
+          </div>
+          <button type="button" class="btn btn-outline" onclick="navigate('packages')">Explore All Packages →</button>
+        </div>
+        <div class="packages-grid reveal" id="homePackagesGrid"></div>
+      </div>
+    </section>
+
+    <!-- How Booking Works -->
+    <section class="section section-cream">
+      <div class="container reveal">
+        <span class="eyebrow">Booking Journey</span>
+        <h2 class="section-title">How Booking Works</h2>
+        <div class="steps-grid" style="margin-top:32px;">
+          <div class="step-item"><span>01</span><h4>Choose Service &amp; Package</h4><p>Explore the gallery and choose Photography, Videography, or Combo tailored to your occasion.</p></div>
+          <div class="step-item"><span>02</span><h4>Submit Date &amp; Time</h4><p>Send your preferred date, time slot, location, and guest count through the form or WhatsApp.</p></div>
+          <div class="step-item"><span>03</span><h4>Studio Review</h4><p>Your enquiry stays pending until Ahmadpur Graphic 3 verifies team availability and confirms details.</p></div>
+          <div class="step-item"><span>04</span><h4>Approval &amp; Session</h4><p>Once approved by the studio, you receive confirmation and guidance ahead of your celebration.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section">
+      <div class="container reveal">
+        <div class="section-head">
+          <span class="eyebrow">Common Questions</span>
+          <h2 class="section-title">Frequently Asked Questions</h2>
+        </div>
+        <div class="faq-list" id="faqList"></div>
+      </div>
+    </section>
+
+    <!-- Closing CTA -->
+    <section class="section section-dark eid-pattern" style="text-align:center;">
+      <div class="container reveal" style="max-width:720px;">
+        <span class="eyebrow no-line">Ahmadpur East, Punjab</span>
+        <h2 class="section-title" style="margin-top:12px;">Reserve Your Eid, Family, or Wedding Date</h2>
+        <div class="eid-divider light" aria-hidden="true"><span>✦</span></div>
+        <p class="lead" style="margin:18px auto 30px;">Check slot availability and send your formatted enquiry directly to Ahmadpur Graphic 3 on WhatsApp.</p>
+        <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:12px;">
+          <button type="button" class="btn btn-gold" onclick="navigate('booking')">Check Availability</button>
+          <a class="btn btn-outline-light" href="https://wa.me/923029155776?text=Assalam-o-Alaikum%2C%20I%20would%20like%20to%20discuss%20an%20upcoming%20event%20with%20Ahmadpur%20Graphic%203." target="_blank" rel="noopener">WhatsApp +92 302 9155776</a>
+        </div>
+      </div>
+    </section>
+  </section>
+
+  <!-- ==================== PAGE 2: PORTFOLIO ==================== -->
+  <section id="view-portfolio" class="page-view">
+    <div class="page-hero eid-pattern">
+      <div class="container">
+        <span class="eyebrow">Editorial Archive</span>
+        <h1>Portfolio</h1>
+        <p class="lead">Filter by category and open any image in the full-screen lightbox with keyboard arrows or touch swipe.</p>
+        <div class="sample-notice" style="background:rgba(214,184,122,0.12); border-color:rgba(214,184,122,0.35); color:var(--gold-bright);">Illustrative sample imagery — replace with Ahmadpur Graphic 3’s original photographs.</div>
+      </div>
+    </div>
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar" id="portfolioFilters" role="tablist" aria-label="Filter portfolio"></div>
+        <div class="portfolio-grid" id="portfolioGrid"></div>
+      </div>
+    </section>
+  </section>
+
+  <!-- ==================== PAGE 3: PACKAGES ==================== -->
+  <section id="view-packages" class="page-view">
+    <div class="page-hero eid-pattern">
+      <div class="container">
+        <span class="eyebrow">Investment &amp; Coverage</span>
+        <h1>Packages</h1>
+        <p class="lead">Editable package tiers ready for Ahmadpur Graphic 3’s confirmed PKR pricing, coverage hours, and deliverables.</p>
+      </div>
+    </div>
+    <section class="section">
+      <div class="container">
+        <div class="warn-box" style="margin-top:0; margin-bottom:32px;">
+          <strong>Authenticity Note:</strong> Exact pricing, session durations, and quantities are intentionally editable placeholders until confirmed by the studio.
+        </div>
+        <div class="packages-grid" id="fullPackagesGrid"></div>
+      </div>
+    </section>
+  </section>
+
+  <!-- ==================== PAGE 4: ABOUT ==================== -->
+  <section id="view-about" class="page-view">
+    <div class="page-hero eid-pattern">
+      <div class="container">
+        <span class="eyebrow">About The Studio</span>
+        <h1>Ahmadpur Graphic 3</h1>
+        <p class="lead">Photography and cinematic videography rooted in Ahmadpur East, Punjab, shaped by tradition, warmth, and honest storytelling.</p>
+      </div>
+    </div>
+    <section class="section">
+      <div class="container">
+        <div class="overview-grid">
+          <div>
+            <h2 class="section-title" style="margin-top:0;">Our Philosophy</h2>
+            <p class="lead" style="margin-top:16px;">Celebrations are made of quiet, fleeting details — morning light on festive Eid attire, multi-generational laughter on a family veranda, heirloom jewelry, and heartfelt glances before a ceremony. We preserve those moments naturally without stiff posing.</p>
+            <p class="lead" style="margin-top:14px;">Based in Ahmadpur East, we plan every session directly with your family so coverage feels calm, respectful, and timeless.</p>
+          </div>
+          <div>
+            <img src="assets/watermarked_img_12705379885435597409.jpg" alt="Wedding jewelry and calligraphy detail preview" style="width:100%; border:1px solid var(--border); margin-bottom:24px;" />
+            <div class="detail-list" id="aboutContactDetails"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </section>
+
+  <!-- ==================== PAGE 5: BOOKING ==================== -->
+  <section id="view-booking" class="page-view">
+    <div class="page-hero eid-pattern">
+      <div class="container">
+        <span class="eyebrow">Availability Request</span>
+        <h1>Book &amp; Check Availability</h1>
+        <p class="lead">Submit your preferred date, time slot, and event details. Requests remain <strong>Pending</strong> until approved by Ahmadpur Graphic 3.</p>
+      </div>
+    </div>
+    <section class="section">
+      <div class="container">
+        <div class="booking-layout">
+          <div class="form-card">
+            <h2 class="font-serif" style="font-size:30px; font-weight:600; margin:0 0 6px; color:var(--emerald-deep);">Event Enquiry Form</h2>
+            <p class="muted" style="font-size:13.5px; margin:0 0 24px;">All fields marked * are required. Submitting logs a local preview request and generates your formatted WhatsApp message.</p>
+
+            <form id="bookingForm" novalidate>
+              <div class="form-grid cols-2">
+                <div class="field" id="f-name">
+                  <label for="bookName">Customer Full Name *</label>
+                  <input type="text" id="bookName" placeholder="e.g. Ayesha &amp; Bilal" required />
+                  <span class="error-msg">Please enter your full name.</span>
+                </div>
+                <div class="field" id="f-phone">
+                  <label for="bookPhone">WhatsApp Number *</label>
+                  <input type="tel" id="bookPhone" placeholder="e.g. +92 300 0000000" required />
+                  <span class="error-msg">Please enter a valid WhatsApp number.</span>
+                </div>
+              </div>
+
+              <div class="form-grid cols-2" style="margin-top:18px;">
+                <div class="field" id="f-service">
+                  <label for="bookService">Selected Service *</label>
+                  <select id="bookService" required>
+                    <option value="">Choose a service…</option>
+                    <option value="Photography">Photography</option>
+                    <option value="Cinematic Videography">Cinematic Videography</option>
+                    <option value="Photo + Video Combo">Photo + Video Combo</option>
+                  </select>
+                  <span class="error-msg">Please select a service.</span>
+                </div>
+                <div class="field" id="f-package">
+                  <label for="bookPackage">Selected Package *</label>
+                  <select id="bookPackage" required>
+                    <option value="BASIC">BASIC</option>
+                    <option value="STANDARD">STANDARD</option>
+                    <option value="PREMIUM">PREMIUM</option>
+                    <option value="CUSTOM">CUSTOM</option>
+                  </select>
+                  <span class="error-msg">Please select a package.</span>
+                </div>
+              </div>
+
+              <div class="form-grid cols-2" style="margin-top:18px;">
+                <div class="field" id="f-date">
+                  <label for="bookDate">Preferred Booking Date *</label>
+                  <input type="date" id="bookDate" required />
+                  <span class="error-msg">Please choose a preferred date.</span>
+                </div>
+                <div class="field" id="f-guests">
+                  <label for="bookGuests">Number of People *</label>
+                  <input type="number" id="bookGuests" min="1" placeholder="e.g. 120" required />
+                  <span class="error-msg">Please enter approximate guest count.</span>
+                </div>
+              </div>
+
+              <div class="field" id="f-time" style="margin-top:18px;">
+                <label>Preferred Time Slot *</label>
+                <div class="slot-grid" id="slotGrid"></div>
+                <input type="hidden" id="bookTime" value="" />
+                <span class="error-msg">Please select a time slot.</span>
+                <p class="muted" style="font-size:12px; margin:6px 0 0;">Red slots indicate already-booked times that can still be requested separately as a waitlist enquiry.</p>
+              </div>
+
+              <div id="waitlistOptionWrap" class="warn-box" style="display:none;">
+                <strong>Already-Booked Time Selected:</strong> Submitting flags your request as a separate <em>Waitlist / Already-Booked-Time Request</em> for studio review.
+              </div>
+
+              <div class="field" id="f-location" style="margin-top:18px;">
+                <label for="bookLocation">Event Location / Venue *</label>
+                <input type="text" id="bookLocation" placeholder="e.g. Venue name or area in Ahmadpur East" required />
+                <span class="error-msg">Please enter the event location.</span>
+              </div>
+
+              <div class="field" style="margin-top:18px;">
+                <label for="bookNotes">Additional Requirements</label>
+                <textarea id="bookNotes" rows="3" placeholder="Eid shoot, Barat, Walima, family portrait details, or special requests…"></textarea>
+              </div>
+
+              <div class="notice-box">
+                <strong>Important:</strong> Submitting this form does <em>not</em> confirm a booking. Every request stays Pending until approved directly by Ahmadpur Graphic 3.
+              </div>
+
+              <div style="display:flex; flex-wrap:wrap; gap:12px;">
+                <button type="submit" class="btn btn-primary">Submit Booking Request</button>
+                <button type="button" class="btn btn-outline" onclick="prepareDirectWhatsApp()">Open Direct WhatsApp</button>
+              </div>
+            </form>
+
+            <div class="booking-result" id="bookingResult">
+              <span class="status-pill status-Pending">Pending Studio Approval</span>
+              <h3 class="font-serif" style="font-size:26px; font-weight:600; margin:12px 0 6px; color:var(--emerald-deep);">Request Logged Locally</h3>
+              <p class="muted" style="font-size:13.5px; margin:0 0 10px;">Send the formatted WhatsApp enquiry below to notify Ahmadpur Graphic 3 directly.</p>
+              <div class="wa-preview" id="waPreviewText"></div>
+              <div style="display:flex; flex-wrap:wrap; gap:10px;">
+                <a id="waSendLink" class="btn btn-primary" target="_blank" rel="noopener">Send via WhatsApp</a>
+                <button type="button" class="btn btn-outline" onclick="copyWhatsAppText()">Copy Message</button>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <div class="sidebar-box">
+              <img src="assets/logo-dark.png" alt="Ahmadpur Graphic 3 Logo" style="height:48px; width:auto; margin-bottom:14px;" />
+              <h3>Direct Studio Contact</h3>
+              <div class="detail-list">
+                <div class="detail-row"><span>Studio</span><strong>Ahmadpur Graphic 3</strong></div>
+                <div class="detail-row"><span>Location</span><strong>Ahmadpur East, Punjab</strong></div>
+                <div class="detail-row"><span>WhatsApp</span><strong>+92 302 9155776</strong></div>
+              </div>
+              <a class="btn btn-primary" style="width:100%; margin-top:18px;" href="https://wa.me/923029155776?text=Assalam-o-Alaikum%2C%20I%20would%20like%20to%20enquire%20about%20a%20booking%20with%20Ahmadpur%20Graphic%203." target="_blank" rel="noopener">Chat on WhatsApp</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </section>
+
+  <!-- ==================== ADMIN DASHBOARD (PROTOTYPE) ==================== -->
+  <section id="view-admin" class="page-view">
+    <div class="page-hero eid-pattern">
+      <div class="container">
+        <span class="eyebrow">Protected Management Area · Prototype</span>
+        <h1>Studio Admin Dashboard</h1>
+        <p class="lead">Frontend prototype for booking review, slot management, package updates, and studio settings. Real authentication requires backend integration.</p>
+      </div>
+    </div>
+    <section class="section">
+      <div class="container">
+        <div id="adminLoginGate" class="form-card" style="max-width:520px; margin:0 auto;">
+          <h2 class="font-serif" style="font-size:28px; font-weight:600; margin:0 0 8px; color:var(--emerald-deep);">Enter Prototype Admin View</h2>
+          <p class="muted" style="font-size:13.5px; margin:0 0 20px;">No passwords or secrets are embedded in frontend code. Deploy server-side authentication before going live.</p>
+          <button type="button" class="btn btn-primary" style="width:100%;" onclick="unlockAdminDemo()">Open Admin Dashboard Prototype</button>
+        </div>
+
+        <div id="adminWorkspace" style="display:none;">
+          <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px; margin-bottom:24px;">
+            <div class="warn-box" style="margin:0; flex:1; min-width:260px;"><strong>Prototype Mode:</strong> Changes persist in this browser session only.</div>
+            <button type="button" class="btn btn-outline btn-sm" onclick="lockAdminDemo()">Lock Prototype</button>
+          </div>
+          <div class="kpi-row" id="adminKpis"></div>
+          <div class="admin-tabs">
+            <button type="button" class="admin-tab active" data-tab="bookings" onclick="switchAdminTab('bookings')">Bookings</button>
+            <button type="button" class="admin-tab" data-tab="slots" onclick="switchAdminTab('slots')">Availability Slots</button>
+            <button type="button" class="admin-tab" data-tab="packages" onclick="switchAdminTab('packages')">Packages</button>
+            <button type="button" class="admin-tab" data-tab="studio" onclick="switchAdminTab('studio')">Studio Info</button>
+          </div>
+          <div id="adminTabBookings">
+            <div style="display:flex; flex-wrap:wrap; gap:12px; margin-bottom:16px;">
+              <input type="search" id="adminSearch" placeholder="Search name, phone, venue…" style="padding:10px 14px; border:1px solid var(--border-strong); background:#fff; min-width:220px;" oninput="renderAdminBookings()" />
+              <select id="adminStatusFilter" style="padding:10px 14px; border:1px solid var(--border-strong); background:#fff;" onchange="renderAdminBookings()">
+                <option value="ALL">All Statuses</option>
+                <option value="Pending">Pending</option>
+                <option value="Approved">Approved</option>
+                <option value="Rejected">Rejected</option>
+                <option value="Cancelled">Cancelled</option>
+              </select>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>Customer</th><th>Service &amp; Package</th><th>Date &amp; Slot</th><th>Location &amp; Guests</th><th>Status</th><th>Actions</th></tr></thead>
+                <tbody id="adminBookingsBody"></tbody>
+              </table>
+            </div>
+          </div>
+          <div id="adminTabSlots" style="display:none;">
+            <div class="form-card" style="max-width:680px;">
+              <h3 class="font-serif" style="font-size:24px; margin:0 0 8px;">Mark Date / Time Unavailable</h3>
+              <div class="form-grid cols-2">
+                <div class="field"><label for="adminSlotDate">Date</label><input type="date" id="adminSlotDate" onchange="renderAdminSlots()" /></div>
+                <div class="field"><label for="adminSlotSelect">Time Slot</label><select id="adminSlotSelect"></select></div>
+              </div>
+              <button type="button" class="btn btn-primary btn-sm" style="margin-top:16px;" onclick="toggleBlockedSlot()">Toggle Unavailable Status</button>
+              <div id="blockedSlotsList" style="margin-top:20px;"></div>
+            </div>
+          </div>
+          <div id="adminTabPackages" style="display:none;"><div id="adminPackagesEditor" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:18px;"></div></div>
+          <div id="adminTabStudio" style="display:none;">
+            <div class="form-card" style="max-width:640px;">
+              <h3 class="font-serif" style="font-size:24px; margin:0 0 16px;">Studio Profile Configuration</h3>
+              <div class="form-grid">
+                <div class="field"><label for="cfgName">Studio Name</label><input type="text" id="cfgName" /></div>
+                <div class="field"><label for="cfgLocation">Location</label><input type="text" id="cfgLocation" /></div>
+                <div class="field"><label for="cfgWhatsapp">WhatsApp Number</label><input type="text" id="cfgWhatsapp" /></div>
+                <div class="field"><label for="cfgHours">Operating Hours</label><input type="text" id="cfgHours" /></div>
+              </div>
+              <button type="button" class="btn btn-gold btn-sm" style="margin-top:18px;" onclick="saveStudioConfig()">Save Studio Info</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </section>
+</main>
+
+<footer class="site-footer eid-pattern">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <img src="assets/logo-light.png" alt="Ahmadpur Graphic 3 Photography Studio" class="footer-logo-img" />
+        <p style="font-size:13.5px; color:rgba(250,246,238,0.72); max-width:38ch; margin:0;">Traditional Eid portraits, wedding photography, and cinematic films crafted in Ahmadpur East, Punjab, Pakistan.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul>
+          <li><button type="button" onclick="navigate('home')">Overview</button></li>
+          <li><button type="button" onclick="navigate('portfolio')">Portfolio</button></li>
+          <li><button type="button" onclick="navigate('packages')">Packages</button></li>
+          <li><button type="button" onclick="navigate('about')">About the Studio</button></li>
+          <li><button type="button" onclick="navigate('booking')">Check Availability</button></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Studio Contact</h4>
+        <ul>
+          <li>Ahmadpur East, Punjab, Pakistan</li>
+          <li><a href="https://wa.me/923029155776" target="_blank" rel="noopener">WhatsApp: +92 302 9155776</a></li>
+          <li style="padding-top:8px;"><button type="button" onclick="navigate('admin')" style="font-size:12px; color:var(--gold-bright);">Admin Portal (Prototype) →</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="yearNow"></span> Ahmadpur Graphic 3. All rights reserved.</span>
+      <span>Official uploaded logo · Illustrative preview imagery &amp; editable package placeholders.</span>
+    </div>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Portfolio image viewer">
+  <button type="button" class="lb-btn lb-close" aria-label="Close gallery" onclick="closeLightbox()">×</button>
+  <button type="button" class="lb-btn lb-prev" aria-label="Previous image" onclick="stepLightbox(-1)">‹</button>
+  <div class="lightbox-img-wrap"><img id="lbImg" src="" alt="" /></div>
+  <div class="lightbox-caption"><small id="lbCategory"></small><strong id="lbTitle"></strong></div>
+  <button type="button" class="lb-btn lb-next" aria-label="Next image" onclick="stepLightbox(1)">›</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+const STUDIO_CONFIG = {
+  name: 'Ahmadpur Graphic 3',
+  category: 'Photography & Videography Studio',
+  location: 'Ahmadpur East, Punjab, Pakistan',
+  whatsappDisplay: '+92 302 9155776',
+  whatsappRaw: '923029155776',
+  hours: 'By Appointment (Editable)',
+  timeSlots: ['Morning (9:00 AM)', 'Midday (12:30 PM)', 'Afternoon (3:30 PM)', 'Evening (6:00 PM)', 'Night Event (8:30 PM)'],
+  portfolioCategories: ['All', 'Photography', 'Cinematic Videography', 'Wedding & Events', 'Family Portraits', 'Eid Photography'],
+  portfolio: [
+    { id: 1, title: 'Golden Hour Courtyard', category: 'Wedding & Events', subtitle: 'Illustrative Editorial Preview', src: 'assets/watermarked_img_6349970127252568271.jpg' },
+    { id: 2, title: 'Bridal Window Light', category: 'Photography', subtitle: 'Illustrative Portrait Preview', src: 'assets/watermarked_img_4616527851213402314.jpg' },
+    { id: 3, title: 'Reception Film Coverage', category: 'Cinematic Videography', subtitle: 'Illustrative Motion Preview', src: 'assets/watermarked_img_14484937413520485656.jpg' },
+    { id: 4, title: 'Veranda Generations', category: 'Family Portraits', subtitle: 'Illustrative Family Preview', src: 'assets/watermarked_img_2197687957662152406.jpg' },
+    { id: 5, title: 'Morning Light Festive', category: 'Eid Photography', subtitle: 'Illustrative Eid Preview', src: 'assets/watermarked_img_12348432838710671653.jpg' },
+    { id: 6, title: 'Heirloom Details & Florals', category: 'Photography', subtitle: 'Illustrative Still-Life Preview', src: 'assets/watermarked_img_12705379885435597409.jpg' }
+  ],
+  packages: [
+    { id: 'BASIC', name: 'BASIC', tag: 'Essential Tier', category: 'Photography', price: 'Price on Request', priceNote: 'Editable placeholder — confirm PKR rate', duration: 'Duration to be confirmed', description: 'Ideal for Eid portraits, intimate family sessions, or concise single-gathering coverage.', inclusions: ['Session duration to be configured', 'Edited photo count to be confirmed', 'Delivery method & timeline (editable)'], featured: false },
+    { id: 'STANDARD', name: 'STANDARD', tag: 'Balanced Coverage', category: 'Photo + Video Combo', price: 'Price on Request', priceNote: 'Editable placeholder — confirm PKR rate', duration: 'Duration to be confirmed', description: 'A balanced photography and film option tailored for family events or single-day celebrations.', inclusions: ['Team composition to be confirmed', 'Edited photography deliverables (editable)', 'Highlight / film scope to be configured'], featured: false },
+    { id: 'PREMIUM', name: 'PREMIUM', tag: 'Recommended Tier', category: 'Photo + Video Combo', price: 'Price on Request', priceNote: 'Editable placeholder — confirm PKR rate', duration: 'Duration to be confirmed', description: 'Comprehensive still and cinematic coverage crafted for flagship wedding functions.', inclusions: ['Extended coverage scope (editable)', 'Album / print inclusions to be confirmed', 'Cinematic highlight & full event film (editable)'], featured: true },
+    { id: 'CUSTOM', name: 'CUSTOM', tag: 'Tailored Proposal', category: 'Photo + Video Combo', price: 'Custom Quote', priceNote: 'Built around your event schedule', duration: 'Flexible multi-day options', description: 'Designed around multi-day weddings, outstation travel, or bespoke Eid portrait concepts.', inclusions: ['Custom team size & hours', 'Choice of photography, film, or combo', 'Direct consultation via WhatsApp'], featured: false }
+  ],
+  faqs: [
+    { q: 'How do I check availability and book Ahmadpur Graphic 3?', a: 'Open Check Availability, pick your service, package, date, and time slot, and submit the form. Send the formatted WhatsApp message to +92 302 9155776. Bookings remain pending until approved by the studio.' },
+    { q: 'What happens if my preferred time slot is already booked?', a: 'Select the booked slot anyway to submit a separate waitlist enquiry. The studio will review and reply with alternate timings or team coverage options.' },
+    { q: 'Why do packages show "Price on Request"?', a: 'No prices, durations, or deliverable quantities are invented. Confirmed PKR rates are shared directly by the studio and can be updated in the configuration.' },
+    { q: 'Where is Ahmadpur Graphic 3 located?', a: 'Ahmadpur East, Punjab, Pakistan. Contact us directly on WhatsApp (+92 302 9155776) for consultations and venue discussions.' }
+  ]
+};
+
+let state = { route: 'home', portfolioFilter: 'All', lightboxIndex: 0, adminUnlocked: false, bookings: [], blockedSlots: {} };
+
+function loadState() {
+  try {
+    const saved = localStorage.getItem('ag3_eid_state_v1');
+    if (saved) {
+      const p = JSON.parse(saved);
+      if (Array.isArray(p.bookings)) state.bookings = p.bookings;
+      if (p.blockedSlots && typeof p.blockedSlots === 'object') state.blockedSlots = p.blockedSlots;
+      if (p.studioMeta) Object.assign(STUDIO_CONFIG, p.studioMeta);
+      if (Array.isArray(p.packages)) STUDIO_CONFIG.packages = p.packages;
+    }
+  } catch (e) {}
+}
+function persistState() {
+  try {
+    localStorage.setItem('ag3_eid_state_v1', JSON.stringify({
+      bookings: state.bookings, blockedSlots: state.blockedSlots, packages: STUDIO_CONFIG.packages,
+      studioMeta: { name: STUDIO_CONFIG.name, location: STUDIO_CONFIG.location, whatsappDisplay: STUDIO_CONFIG.whatsappDisplay, whatsappRaw: STUDIO_CONFIG.whatsappRaw, hours: STUDIO_CONFIG.hours }
+    }));
+  } catch (e) {}
+}
+function showToast(msg) {
+  const el = document.getElementById('toast');
+  if (!el) return;
+  el.textContent = msg; el.classList.add('show');
+  clearTimeout(window.__toastTimer);
+  window.__toastTimer = setTimeout(() => el.classList.remove('show'), 3200);
+}
+function navigate(route) {
+  const valid = ['home', 'portfolio', 'packages', 'about', 'booking', 'admin'];
+  if (!valid.includes(route)) route = 'home';
+  state.route = route;
+  document.querySelectorAll('.page-view').forEach(v => v.classList.remove('active'));
+  const target = document.getElementById('view-' + route);
+  if (target) target.classList.add('active');
+  document.querySelectorAll('.nav-link, .mobile-nav-link').forEach(btn => btn.classList.toggle('active', btn.dataset.route === route));
+  const mm = document.getElementById('mobileMenu'), mt = document.getElementById('menuToggle');
+  if (mm && mt) { mm.classList.remove('open'); mm.setAttribute('aria-hidden','true'); mt.classList.remove('open'); mt.setAttribute('aria-expanded','false'); }
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+  setTimeout(observeReveals, 80);
+  if (route === 'booking') renderSlots();
+  if (route === 'admin' && state.adminUnlocked) renderAdminAll();
+}
+function toggleMobileMenu() {
+  const mm = document.getElementById('mobileMenu'), mt = document.getElementById('menuToggle');
+  const open = mm.classList.toggle('open');
+  mt.classList.toggle('open', open);
+  mm.setAttribute('aria-hidden', String(!open));
+  mt.setAttribute('aria-expanded', String(open));
+}
+function renderStudioDetails() {
+  const rows = [
+    ['Studio Name', STUDIO_CONFIG.name], ['Category', STUDIO_CONFIG.category],
+    ['Location', STUDIO_CONFIG.location], ['WhatsApp', STUDIO_CONFIG.whatsappDisplay],
+    ['Hours', STUDIO_CONFIG.hours], ['Booking Process', 'Enquiry → Review → Approval']
+  ];
+  const html = rows.map(([k, v]) => `<div class="detail-row"><span>${escapeHtml(k)}</span><strong>${escapeHtml(v)}</strong></div>`).join('');
+  ['studioOverviewDetails', 'aboutContactDetails'].forEach(id => { const el = document.getElementById(id); if (el) el.innerHTML = html; });
+}
+function renderPackages(containerId) {
+  const wrap = document.getElementById(containerId);
+  if (!wrap) return;
+  wrap.innerHTML = STUDIO_CONFIG.packages.map(pkg => `
+    <div class="package-card ${pkg.featured ? 'featured' : ''}">
+      <div class="pkg-tag">${escapeHtml(pkg.tag)}</div>
+      <h3>${escapeHtml(pkg.name)}</h3>
+      <p class="muted" style="font-size:13.5px; margin:0;">${escapeHtml(pkg.description)}</p>
+      <div class="pkg-price">${escapeHtml(pkg.price)}<small>${escapeHtml(pkg.priceNote)}</small></div>
+      <div class="pkg-meta"><strong>Category:</strong> ${escapeHtml(pkg.category)}<br/><strong>Duration:</strong> ${escapeHtml(pkg.duration)}</div>
+      <ul class="pkg-list">${pkg.inclusions.map(i => `<li>${escapeHtml(i)}</li>`).join('')}</ul>
+      <button type="button" class="btn ${pkg.featured ? 'btn-primary' : 'btn-outline'}" style="width:100%;" onclick="selectPackageAndBook('${escapeAttr(pkg.id)}','${escapeAttr(pkg.category)}')">Select ${escapeHtml(pkg.name)}</button>
+    </div>
+  `).join('');
+}
+function selectPackageAndBook(pkgId, serviceCategory) {
+  navigate('booking');
+  setTimeout(() => {
+    document.getElementById('bookPackage').value = pkgId;
+    if (serviceCategory) document.getElementById('bookService').value = serviceCategory;
+    showToast(`${pkgId} package preselected.`);
+  }, 60);
+}
+function selectServiceAndBook(service) {
+  navigate('booking');
+  setTimeout(() => { document.getElementById('bookService').value = service; showToast(`${service} preselected.`); }, 60);
+}
+function renderPortfolioFilters() {
+  const bar = document.getElementById('portfolioFilters');
+  if (!bar) return;
+  bar.innerHTML = STUDIO_CONFIG.portfolioCategories.map(cat => `<button type="button" class="filter-btn ${state.portfolioFilter === cat ? 'active' : ''}" role="tab" aria-selected="${state.portfolioFilter === cat}" onclick="setPortfolioFilter('${escapeAttr(cat)}')">${escapeHtml(cat)}</button>`).join('');
+}
+function setPortfolioFilter(cat) { state.portfolioFilter = cat; renderPortfolioFilters(); renderPortfolioGrid(); }
+function renderPortfolioGrid() {
+  const grid = document.getElementById('portfolioGrid');
+  if (!grid) return;
+  const items = state.portfolioFilter === 'All' ? STUDIO_CONFIG.portfolio : STUDIO_CONFIG.portfolio.filter(p => p.category === state.portfolioFilter);
+  grid.innerHTML = items.map(item => {
+    const idx = STUDIO_CONFIG.portfolio.findIndex(p => p.id === item.id);
+    return `<button type="button" class="portfolio-card" onclick="openLightbox(${idx})"><div class="img-wrap"><img src="${escapeAttr(item.src)}" alt="${escapeAttr(item.title)}" loading="lazy" /></div><div class="portfolio-card-info"><small>${escapeHtml(item.category)}</small><strong>${escapeHtml(item.title)}</strong><span>${escapeHtml(item.subtitle)}</span></div></button>`;
+  }).join('');
+}
+function openLightbox(idx) {
+  state.lightboxIndex = (idx + STUDIO_CONFIG.portfolio.length) % STUDIO_CONFIG.portfolio.length;
+  updateLightboxContent();
+  document.getElementById('lightbox').classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+function closeLightbox() { document.getElementById('lightbox').classList.remove('open'); document.body.style.overflow = ''; }
+function stepLightbox(dir) { state.lightboxIndex = (state.lightboxIndex + dir + STUDIO_CONFIG.portfolio.length) % STUDIO_CONFIG.portfolio.length; updateLightboxContent(); }
+function updateLightboxContent() {
+  const item = STUDIO_CONFIG.portfolio[state.lightboxIndex];
+  if (!item) return;
+  document.getElementById('lbImg').src = item.src;
+  document.getElementById('lbImg').alt = item.title;
+  document.getElementById('lbCategory').textContent = `${item.category} · ${state.lightboxIndex + 1} / ${STUDIO_CONFIG.portfolio.length}`;
+  document.getElementById('lbTitle').textContent = item.title;
+}
+function renderFaqs() {
+  const wrap = document.getElementById('faqList');
+  if (!wrap) return;
+  wrap.innerHTML = STUDIO_CONFIG.faqs.map((f, i) => `<div class="faq-item" id="faq-${i}"><button type="button" class="faq-btn" aria-expanded="false" onclick="toggleFaq(${i})"><span>${escapeHtml(f.q)}</span><span class="faq-icon">+</span></button><div class="faq-panel"><p>${escapeHtml(f.a)}</p></div></div>`).join('');
+}
+function toggleFaq(i) {
+  const item = document.getElementById('faq-' + i);
+  const open = item.classList.toggle('open');
+  item.querySelector('.faq-btn').setAttribute('aria-expanded', String(open));
+  const panel = item.querySelector('.faq-panel');
+  panel.style.maxHeight = open ? panel.scrollHeight + 'px' : '0';
+}
+function isSlotBooked(d, s) {
+  if (!d) return false;
+  return (state.blockedSlots[d] || []).includes(s) || state.bookings.some(b => b.date === d && b.time === s && b.status === 'Approved');
+}
+function renderSlots() {
+  const grid = document.getElementById('slotGrid'), d = document.getElementById('bookDate').value, cur = document.getElementById('bookTime').value;
+  if (!grid) return;
+  grid.innerHTML = STUDIO_CONFIG.timeSlots.map(slot => {
+    const booked = isSlotBooked(d, slot);
+    return `<button type="button" class="slot-btn ${booked ? 'booked' : ''} ${cur === slot ? 'active' : ''}" onclick="chooseSlot('${escapeAttr(slot)}')">${escapeHtml(slot)}${booked ? '<br/><small style="font-size:10px;">Booked</small>' : ''}</button>`;
+  }).join('');
+  document.getElementById('waitlistOptionWrap').style.display = (cur && isSlotBooked(d, cur)) ? 'block' : 'none';
+}
+function chooseSlot(slot) { document.getElementById('bookTime').value = slot; document.getElementById('f-time').classList.remove('has-error'); renderSlots(); }
+function buildWhatsAppMessage(d) {
+  return [
+    `Assalam-o-Alaikum ${STUDIO_CONFIG.name},`,
+    `I would like to submit a booking enquiry:`,
+    ``,
+    `• Name: ${d.name}`,
+    `• WhatsApp: ${d.phone}`,
+    `• Service: ${d.service}`,
+    `• Package: ${d.package}`,
+    `• Preferred Date: ${d.date}`,
+    `• Preferred Time: ${d.time}`,
+    `• Location: ${d.location}`,
+    `• Guests / People: ${d.guests}`,
+    d.isWaitlist ? `• Request Type: Already-Booked-Time / Waitlist Request` : `• Request Type: Standard Availability Enquiry`,
+    d.notes ? `• Additional Notes: ${d.notes}` : null,
+    ``,
+    `Note: Pending studio approval.`
+  ].filter(Boolean).join('\n');
+}
+function validateBookingForm() {
+  const fields = [
+    ['f-name','bookName',v=>v.trim().length>=2], ['f-phone','bookPhone',v=>v.replace(/\D/g,'').length>=7],
+    ['f-service','bookService',v=>v.trim().length>0], ['f-package','bookPackage',v=>v.trim().length>0],
+    ['f-date','bookDate',v=>v.trim().length>0], ['f-guests','bookGuests',v=>Number(v)>=1],
+    ['f-time','bookTime',v=>v.trim().length>0], ['f-location','bookLocation',v=>v.trim().length>=2]
+  ];
+  let okAll = true;
+  fields.forEach(([fid, eid, fn]) => {
+    const ok = fn(document.getElementById(eid).value);
+    document.getElementById(fid).classList.toggle('has-error', !ok);
+    if (!ok) okAll = false;
+  });
+  return okAll;
+}
+function handleBookingSubmit(e) {
+  e.preventDefault();
+  if (!validateBookingForm()) { showToast('Please complete all required fields.'); return; }
+  const date = document.getElementById('bookDate').value, time = document.getElementById('bookTime').value;
+  const booking = {
+    id: 'REQ-' + Date.now().toString().slice(-6),
+    name: document.getElementById('bookName').value.trim(), phone: document.getElementById('bookPhone').value.trim(),
+    service: document.getElementById('bookService').value, package: document.getElementById('bookPackage').value,
+    date, time, location: document.getElementById('bookLocation').value.trim(), guests: document.getElementById('bookGuests').value,
+    notes: document.getElementById('bookNotes').value.trim(), isWaitlist: isSlotBooked(date, time), status: 'Pending', createdAt: new Date().toISOString()
+  };
+  state.bookings.unshift(booking); persistState();
+  const waText = buildWhatsAppMessage(booking);
+  document.getElementById('waPreviewText').textContent = waText;
+  document.getElementById('waSendLink').href = `https://wa.me/${STUDIO_CONFIG.whatsappRaw}?text=${encodeURIComponent(waText)}`;
+  document.getElementById('bookingResult').classList.add('visible');
+  showToast('Enquiry logged as Pending. Send via WhatsApp to notify the studio.');
+}
+function prepareDirectWhatsApp() {
+  const draft = {
+    name: document.getElementById('bookName').value.trim() || '[Not provided]',
+    phone: document.getElementById('bookPhone').value.trim() || '[Not provided]',
+    service: document.getElementById('bookService').value || '[Not selected]',
+    package: document.getElementById('bookPackage').value || '[Not selected]',
+    date: document.getElementById('bookDate').value || '[Not selected]',
+    time: document.getElementById('bookTime').value || '[Not selected]',
+    location: document.getElementById('bookLocation').value.trim() || '[Not provided]',
+    guests: document.getElementById('bookGuests').value || '[Not provided]',
+    notes: document.getElementById('bookNotes').value.trim(), isWaitlist: false
+  };
+  window.open(`https://wa.me/${STUDIO_CONFIG.whatsappRaw}?text=${encodeURIComponent(buildWhatsAppMessage(draft))}`, '_blank', 'noopener');
+}
+function copyWhatsAppText() {
+  const txt = document.getElementById('waPreviewText').textContent;
+  if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(() => showToast('WhatsApp message copied.'));
+  else { const ta = document.createElement('textarea'); ta.value = txt; document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); showToast('Copied.'); } catch(e){} document.body.removeChild(ta); }
+}
+
+// Admin Prototype
+function unlockAdminDemo() { state.adminUnlocked = true; document.getElementById('adminLoginGate').style.display='none'; document.getElementById('adminWorkspace').style.display='block'; renderAdminAll(); }
+function lockAdminDemo() { state.adminUnlocked = false; document.getElementById('adminLoginGate').style.display='block'; document.getElementById('adminWorkspace').style.display='none'; }
+function switchAdminTab(tab) {
+  document.querySelectorAll('.admin-tab').forEach(b => b.classList.toggle('active', b.dataset.tab === tab));
+  ['bookings','slots','packages','studio'].forEach(t => { const el = document.getElementById('adminTab' + t[0].toUpperCase() + t.slice(1)); if (el) el.style.display = t === tab ? 'block' : 'none'; });
+  if (tab === 'slots') renderAdminSlots();
+  if (tab === 'packages') renderAdminPackagesEditor();
+  if (tab === 'studio') loadStudioConfigForm();
+}
+function renderAdminAll() { renderAdminKpis(); renderAdminBookings(); renderAdminSlots(); }
+function renderAdminKpis() {
+  const total = state.bookings.length, pending = state.bookings.filter(b=>b.status==='Pending').length, approved = state.bookings.filter(b=>b.status==='Approved').length, wl = state.bookings.filter(b=>b.isWaitlist).length;
+  document.getElementById('adminKpis').innerHTML = `<div class="kpi-card"><small>Total Requests</small><strong>${total}</strong></div><div class="kpi-card"><small>Pending</small><strong>${pending}</strong></div><div class="kpi-card"><small>Approved</small><strong>${approved}</strong></div><div class="kpi-card"><small>Waitlist Requests</small><strong>${wl}</strong></div>`;
+}
+function renderAdminBookings() {
+  const tbody = document.getElementById('adminBookingsBody'), q = (document.getElementById('adminSearch')?.value || '').toLowerCase(), st = document.getElementById('adminStatusFilter')?.value || 'ALL';
+  const rows = state.bookings.filter(b => (st === 'ALL' || b.status === st) && (!q || [b.name,b.phone,b.location,b.service,b.package].join(' ').toLowerCase().includes(q)));
+  if (!rows.length) { tbody.innerHTML = `<tr><td colspan="6" style="text-align:center; padding:28px; color:var(--muted);">No booking requests yet in this browser session.</td></tr>`; return; }
+  tbody.innerHTML = rows.map(b => `<tr><td><strong>${escapeHtml(b.name)}</strong><br/><span class="muted">${escapeHtml(b.phone)}</span></td><td>${escapeHtml(b.service)}<br/><small>${escapeHtml(b.package)}</small></td><td>${escapeHtml(b.date)}<br/><small>${escapeHtml(b.time)}</small></td><td>${escapeHtml(b.location)}<br/><small>${escapeHtml(String(b.guests))} people</small></td><td><span class="status-pill status-${escapeAttr(b.status)}">${escapeHtml(b.status)}</span></td><td><div style="display:flex; gap:6px; flex-wrap:wrap;"><button type="button" class="btn btn-primary btn-sm" style="padding:5px 9px;" onclick="updateBookingStatus('${escapeAttr(b.id)}','Approved')">Approve</button><button type="button" class="btn btn-outline btn-sm" style="padding:5px 9px;" onclick="updateBookingStatus('${escapeAttr(b.id)}','Rejected')">Reject</button></div></td></tr>`).join('');
+}
+function updateBookingStatus(id, status) {
+  const target = state.bookings.find(b => b.id === id);
+  if (!target) return;
+  if (status === 'Approved' && state.bookings.some(b => b.id !== id && b.date === target.date && b.time === target.time && b.status === 'Approved')) {
+    showToast('Another booking is already Approved for that date & time.'); return;
+  }
+  target.status = status; persistState(); renderAdminAll(); renderSlots(); showToast(`Booking ${id} marked ${status}.`);
+}
+function renderAdminSlots() {
+  const sel = document.getElementById('adminSlotSelect');
+  if (sel && !sel.options.length) sel.innerHTML = STUDIO_CONFIG.timeSlots.map(s => `<option value="${escapeAttr(s)}">${escapeHtml(s)}</option>`).join('');
+  const list = document.getElementById('blockedSlotsList');
+  if (!list) return;
+  const entries = Object.entries(state.blockedSlots).filter(([, arr]) => arr.length);
+  list.innerHTML = entries.length ? `<div class="detail-list">` + entries.map(([d, arr]) => `<div class="detail-row"><span>${escapeHtml(d)}</span><strong>${arr.map(s => escapeHtml(s)).join(', ')}</strong></div>`).join('') + `</div>` : `<p class="muted" style="font-size:13px;">No manually blocked slots yet.</p>`;
+}
+function toggleBlockedSlot() {
+  const d = document.getElementById('adminSlotDate').value, s = document.getElementById('adminSlotSelect').value;
+  if (!d) { showToast('Choose a date first.'); return; }
+  if (!state.blockedSlots[d]) state.blockedSlots[d] = [];
+  const i = state.blockedSlots[d].indexOf(s);
+  if (i >= 0) { state.blockedSlots[d].splice(i, 1); showToast(`${s} reopened.`); } else { state.blockedSlots[d].push(s); showToast(`${s} marked unavailable.`); }
+  persistState(); renderAdminSlots(); renderSlots();
+}
+function renderAdminPackagesEditor() {
+  const wrap = document.getElementById('adminPackagesEditor');
+  if (!wrap) return;
+  wrap.innerHTML = STUDIO_CONFIG.packages.map((p, idx) => `<div class="form-card" style="padding:20px;"><h4 class="font-serif" style="font-size:22px; margin:0 0 12px;">${escapeHtml(p.name)}</h4><div class="field" style="margin-bottom:10px;"><label>Price Label</label><input type="text" id="edit-pkg-price-${idx}" value="${escapeAttr(p.price)}" /></div><div class="field" style="margin-bottom:10px;"><label>Duration</label><input type="text" id="edit-pkg-dur-${idx}" value="${escapeAttr(p.duration)}" /></div><button type="button" class="btn btn-gold btn-sm" onclick="savePackageEdit(${idx})">Save</button></div>`).join('');
+}
+function savePackageEdit(idx) {
+  STUDIO_CONFIG.packages[idx].price = document.getElementById(`edit-pkg-price-${idx}`).value.trim() || STUDIO_CONFIG.packages[idx].price;
+  STUDIO_CONFIG.packages[idx].duration = document.getElementById(`edit-pkg-dur-${idx}`).value.trim() || STUDIO_CONFIG.packages[idx].duration;
+  persistState(); renderPackages('homePackagesGrid'); renderPackages('fullPackagesGrid'); showToast('Package updated for this session.');
+}
+function loadStudioConfigForm() {
+  document.getElementById('cfgName').value = STUDIO_CONFIG.name;
+  document.getElementById('cfgLocation').value = STUDIO_CONFIG.location;
+  document.getElementById('cfgWhatsapp').value = STUDIO_CONFIG.whatsappDisplay;
+  document.getElementById('cfgHours').value = STUDIO_CONFIG.hours;
+}
+function saveStudioConfig() {
+  STUDIO_CONFIG.name = document.getElementById('cfgName').value.trim() || STUDIO_CONFIG.name;
+  STUDIO_CONFIG.location = document.getElementById('cfgLocation').value.trim() || STUDIO_CONFIG.location;
+  STUDIO_CONFIG.whatsappDisplay = document.getElementById('cfgWhatsapp').value.trim() || STUDIO_CONFIG.whatsappDisplay;
+  STUDIO_CONFIG.whatsappRaw = STUDIO_CONFIG.whatsappDisplay.replace(/\D/g, '') || STUDIO_CONFIG.whatsappRaw;
+  STUDIO_CONFIG.hours = document.getElementById('cfgHours').value.trim() || STUDIO_CONFIG.hours;
+  persistState(); renderStudioDetails(); showToast('Studio info updated for this session.');
+}
+function escapeHtml(s) { return String(s).replace(/[&<>"']/g, c => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[c])); }
+function escapeAttr(s) { return escapeHtml(s); }
+function observeReveals() {
+  const els = document.querySelectorAll('.page-view.active .reveal');
+  if (!('IntersectionObserver' in window)) { els.forEach(el => el.classList.add('visible')); return; }
+  const obs = new IntersectionObserver(entries => entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); } }), { threshold: 0.1 });
+  els.forEach(el => obs.observe(el));
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+  loadState();
+  document.getElementById('yearNow').textContent = new Date().getFullYear();
+  renderStudioDetails(); renderPackages('homePackagesGrid'); renderPackages('fullPackagesGrid');
+  renderPortfolioFilters(); renderPortfolioGrid(); renderFaqs();
+  const today = new Date().toISOString().split('T')[0];
+  const dateEl = document.getElementById('bookDate');
+  if (dateEl) { dateEl.min = today; dateEl.addEventListener('change', () => { document.getElementById('f-date').classList.remove('has-error'); renderSlots(); }); }
+  const adminDateEl = document.getElementById('adminSlotDate');
+  if (adminDateEl) adminDateEl.value = today;
+  renderSlots();
+  document.getElementById('bookingForm').addEventListener('submit', handleBookingSubmit);
+  document.addEventListener('keydown', e => {
+    if (!document.getElementById('lightbox').classList.contains('open')) return;
+    if (e.key === 'Escape') closeLightbox();
+    if (e.key === 'ArrowRight') stepLightbox(1);
+    if (e.key === 'ArrowLeft') stepLightbox(-1);
+  });
+  let touchX = 0;
+  const lb = document.getElementById('lightbox');
+  lb.addEventListener('touchstart', e => { touchX = e.changedTouches[0].screenX; }, { passive: true });
+  lb.addEventListener('touchend', e => { const dx = e.changedTouches[0].screenX - touchX; if (Math.abs(dx) > 45) stepLightbox(dx < 0 ? 1 : -1); }, { passive: true });
+  lb.addEventListener('click', e => { if (e.target === lb) closeLightbox(); });
+  observeReveals();
+});
+</script>
+</body>
+</html>
